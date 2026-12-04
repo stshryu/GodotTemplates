@@ -1,4 +1,4 @@
-[gd_resource type="AnimationNodeStateMachine" load_steps=3 format=3 uid="uid://t6xo7vthyg5p"]
+[gd_resource type="AnimationNodeStateMachine" format=3 uid="uid://t6xo7vthyg5p"]
 
 [ext_resource type="AnimationNodeBlendSpace2D" uid="uid://f6bvdrw3ubhr" path="res://animation/bearanimation.tres" id="1_gt0s4"]
 

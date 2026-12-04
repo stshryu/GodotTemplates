@@ -1,4 +1,4 @@
-[gd_resource type="AnimationNodeStateMachine" load_steps=19 format=3 uid="uid://dss6ssjg4kmku"]
+[gd_resource type="AnimationNodeStateMachine" format=3 uid="uid://dss6ssjg4kmku"]
 
 [sub_resource type="AnimationNodeAnimation" id="AnimationNodeAnimation_mqvyv"]
 animation = &"idledown"
@@ -13,15 +13,19 @@ animation = &"idleleft"
 animation = &"idleright"
 
 [sub_resource type="AnimationNodeBlendSpace2D" id="AnimationNodeBlendSpace2D_58aac"]
+blend_mode = 1
 blend_point_0/node = SubResource("AnimationNodeAnimation_mqvyv")
 blend_point_0/pos = Vector2(0, 1)
+blend_point_0/name = &"0"
 blend_point_1/node = SubResource("AnimationNodeAnimation_5rs47")
 blend_point_1/pos = Vector2(0, -1)
+blend_point_1/name = &"1"
 blend_point_2/node = SubResource("AnimationNodeAnimation_0v262")
 blend_point_2/pos = Vector2(-1, 0)
+blend_point_2/name = &"2"
 blend_point_3/node = SubResource("AnimationNodeAnimation_s4n2t")
 blend_point_3/pos = Vector2(1, 0)
-blend_mode = 1
+blend_point_3/name = &"3"
 
 [sub_resource type="AnimationNodeAnimation" id="AnimationNodeAnimation_ph7pt"]
 animation = &"walkleft"
@@ -36,15 +40,19 @@ animation = &"walkup"
 animation = &"walkright"
 
 [sub_resource type="AnimationNodeBlendSpace2D" id="AnimationNodeBlendSpace2D_1hju6"]
+blend_mode = 1
 blend_point_0/node = SubResource("AnimationNodeAnimation_ph7pt")
 blend_point_0/pos = Vector2(-1, 0)
+blend_point_0/name = &"0"
 blend_point_1/node = SubResource("AnimationNodeAnimation_a1qws")
 blend_point_1/pos = Vector2(0, 1)
+blend_point_1/name = &"1"
 blend_point_2/node = SubResource("AnimationNodeAnimation_wbs3x")
 blend_point_2/pos = Vector2(0, -1)
+blend_point_2/name = &"2"
 blend_point_3/node = SubResource("AnimationNodeAnimation_8b8bh")
 blend_point_3/pos = Vector2(1, 0)
-blend_mode = 1
+blend_point_3/name = &"3"
 
 [sub_resource type="AnimationNodeAnimation" id="AnimationNodeAnimation_lllck"]
 animation = &"casting"
