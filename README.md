@@ -67,3 +67,7 @@ This collection of GDScript files goes over random bits of knowledge gathered on
 A template that holds the basic systems for a card game/deckbuilder. The cards should be selectable, should be able to move around in hand, as well as a generalized draw/discard pile, as well as stack effects on top of each other.
 
 The cards themselves needs to be easily creatable (reading from a human-friendly data store) that can be edited quickly without writing code.
+
+## 14. [Debuff, Buff System](DebuffBuff/README.md)
+
+A system for tracking debuffs and buffs in the game state.
