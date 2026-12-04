@@ -70,4 +70,4 @@ The cards themselves needs to be easily creatable (reading from a human-friendly
 
 ## 14. [Debuff, Buff System](DebuffBuff/README.md)
 
-A system for tracking debuffs and buffs in the game state.
+A system for tracking debuffs and buffs in the game state using tweens to control their expiry and internal cooldown ticks.
