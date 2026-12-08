@@ -94,4 +94,4 @@ states/Walk/position = Vector2(561, 166)
 states/casting/node = SubResource("AnimationNodeAnimation_lllck")
 states/casting/position = Vector2(702, 219.41)
 transitions = ["Start", "Walk", SubResource("AnimationNodeStateMachineTransition_h2odj"), "Idle", "Walk", SubResource("AnimationNodeStateMachineTransition_r1jb4"), "Walk", "Idle", SubResource("AnimationNodeStateMachineTransition_neh50"), "Idle", "casting", SubResource("AnimationNodeStateMachineTransition_u25eh"), "casting", "Idle", SubResource("AnimationNodeStateMachineTransition_k4d1t"), "Walk", "casting", SubResource("AnimationNodeStateMachineTransition_x8b6l"), "casting", "Walk", SubResource("AnimationNodeStateMachineTransition_uuatv")]
-graph_offset = Vector2(-51, 121.41)
+graph_offset = Vector2(-332, 53.410004)

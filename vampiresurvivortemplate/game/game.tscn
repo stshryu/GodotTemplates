@@ -1,4 +1,4 @@
-[gd_scene load_steps=5 format=3 uid="uid://bff3m3vh3yae1"]
+[gd_scene format=3 uid="uid://bff3m3vh3yae1"]
 
 [ext_resource type="PackedScene" uid="uid://ddfcl58tgwsj7" path="res://Player/player.tscn" id="1_y6yuw"]
 [ext_resource type="Script" uid="uid://c0r55su7wapdy" path="res://game/game.gd" id="1_yi5op"]
@@ -10,30 +10,30 @@ _data = {
 }
 point_count = 6
 
-[node name="Game" type="Node2D"]
+[node name="Game" type="Node2D" unique_id=2091115622]
 script = ExtResource("1_yi5op")
 
-[node name="Player" parent="." instance=ExtResource("1_y6yuw")]
+[node name="Player" parent="." unique_id=1524099643 instance=ExtResource("1_y6yuw")]
 position = Vector2(224, 160)
 
-[node name="Path2D" type="Path2D" parent="Player"]
+[node name="Path2D" type="Path2D" parent="Player" unique_id=572354856]
 position = Vector2(-120, -98.6667)
 scale = Vector2(1, 1.12698)
 curve = SubResource("Curve2D_5eoh7")
 
-[node name="PathFollow2D" type="PathFollow2D" parent="Player/Path2D"]
+[node name="PathFollow2D" type="PathFollow2D" parent="Player/Path2D" unique_id=1657281768]
 unique_name_in_owner = true
 position = Vector2(-296, -168)
-rotation = 1.5708
+rotation = 1.5707964
 
-[node name="Timer" type="Timer" parent="."]
+[node name="Timer" type="Timer" parent="." unique_id=2055456326]
 wait_time = 0.5
 autostart = true
 
-[node name="ExpContainer" type="Node2D" parent="."]
+[node name="ExpContainer" type="Node2D" parent="." unique_id=807138179]
 unique_name_in_owner = true
 
-[node name="ExpDrop" parent="ExpContainer" instance=ExtResource("6_k1w3r")]
+[node name="ExpDrop" parent="ExpContainer" unique_id=1422593390 instance=ExtResource("6_k1w3r")]
 position = Vector2(312, 192)
 
 [connection signal="timeout" from="Timer" to="." method="_on_timer_timeout"]

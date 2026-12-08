@@ -8,7 +8,6 @@ func _ready():
 
 func child_shoot_override(ammo: Ammo):
 	ammo.global_rotation += deg_to_rad(-90)
-	return ammo
 
 func deferred_child_shoot_override(ammo: Ammo):
 	ammo.sprite.rotation_degrees += 90

@@ -38,8 +38,8 @@ func shoot(override_rotation = null):
 	deferred_child_shoot_override(new_ammo)
 
 # Allow children to manipulate the shoot method.
-func child_shoot_override(ammo: Ammo) -> Ammo:
-	return ammo
+func child_shoot_override(ammo: Ammo):
+	pass
 	
 # The deferred method will manipulate an already created (and processed into the scene tree) object 
 # of the ammo, there's no need to return the ammo since we will be manipulating it directly through 

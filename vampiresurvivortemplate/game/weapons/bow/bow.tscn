@@ -1,4 +1,4 @@
-[gd_scene load_steps=4 format=3 uid="uid://chp57yp14kmge"]
+[gd_scene format=3 uid="uid://chp57yp14kmge"]
 
 [ext_resource type="Texture2D" uid="uid://xjohtvlok2k4" path="res://art/Bow.png" id="1_gwkjt"]
 [ext_resource type="Script" uid="uid://epx7x1r7i0ls" path="res://game/weapons/bow/bow.gd" id="1_iekfm"]
@@ -6,27 +6,27 @@
 [sub_resource type="CircleShape2D" id="CircleShape2D_lunni"]
 radius = 128.25
 
-[node name="Bow" type="Area2D"]
+[node name="Bow" type="Area2D" unique_id=1567033210]
 collision_layer = 0
 collision_mask = 2
 script = ExtResource("1_iekfm")
 
-[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=446729761]
 shape = SubResource("CircleShape2D_lunni")
 
-[node name="PivotPoint" type="Marker2D" parent="."]
+[node name="PivotPoint" type="Marker2D" parent="." unique_id=1613344924]
 
-[node name="Sprite" type="Sprite2D" parent="PivotPoint"]
+[node name="Sprite" type="Sprite2D" parent="PivotPoint" unique_id=1286730829]
 position = Vector2(12, 0)
 rotation = -1.5708
 texture = ExtResource("1_gwkjt")
 
-[node name="BulletSpawnPoint" type="Marker2D" parent="PivotPoint/Sprite"]
+[node name="BulletSpawnPoint" type="Marker2D" parent="PivotPoint/Sprite" unique_id=527204448]
 unique_name_in_owner = true
 position = Vector2(1.74846e-07, -4)
 rotation = 1.5708
 
-[node name="Timer" type="Timer" parent="."]
+[node name="Timer" type="Timer" parent="." unique_id=1582700461]
 wait_time = 0.75
 autostart = true
 
