@@ -20,3 +20,6 @@ texture = ExtResource("2_qcxwf")
 [node name="CollisionShape2D" type="CollisionShape2D" parent="Player" unique_id=2103303066]
 position = Vector2(0.5, 0.5)
 shape = SubResource("RectangleShape2D_0n5c8")
+
+[node name="GlobalDebuffTweenContainer" type="Node2D" parent="." unique_id=507519942]
+unique_name_in_owner = true
