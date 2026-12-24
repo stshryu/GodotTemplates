@@ -12,7 +12,7 @@ config_version=5
 
 config/name="DebuffBuffTemplate"
 run/main_scene="uid://b6rry2s61cokn"
-config/features=PackedStringArray("4.7", "Forward Plus")
+config/features=PackedStringArray("4.8", "Forward Plus")
 config/icon="res://icon.svg"
 
 [autoload]

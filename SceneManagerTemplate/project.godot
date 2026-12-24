@@ -12,7 +12,7 @@ config_version=5
 
 config/name="SceneManagerTemplate"
 run/main_scene="uid://mmnspv6lrqxh"
-config/features=PackedStringArray("4.6", "Forward Plus")
+config/features=PackedStringArray("4.8", "Forward Plus")
 config/icon="res://icon.svg"
 
 [autoload]

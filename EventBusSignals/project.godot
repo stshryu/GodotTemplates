@@ -12,7 +12,7 @@ config_version=5
 
 config/name="EventBusSignals"
 run/main_scene="uid://8nh1ti7dbc6t"
-config/features=PackedStringArray("4.6", "Forward Plus")
+config/features=PackedStringArray("4.8", "Forward Plus")
 config/icon="res://icon.svg"
 
 [autoload]
