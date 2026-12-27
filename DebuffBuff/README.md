@@ -45,7 +45,7 @@ master_debuff_key = {
  - We can also do: `_interval_timeout` mapped to `set_delay(timeout)` should delay the tween after its effect **(Tween determines the new tween behavior)**
  - We can also consider using `set_loops(int)` and `tween_interval(int)` to achieve a similar effect **(Same tween exists throughout the entire lifetime of the poison)**
     * `_damage_per_tick` is mapped to an `apply_effect(damage, target)` method that specifies how much damage should be applied to `target`
- - Once it's effect is done (depending on implementation of `a` above) we will create a new tween, or loop the already existing tween.
+ - Once it's effect is done (depending on implementation of our above options) we will create a new tween, or loop the already existing tween.
 5. Once a tween is finished looping (no more ticks left, or original tween is deleted) we delete it from the container, and the debuff is done.
 6. In the base scene: `master_debuff_key` is a dictionary that holds a K:V pairs of targets, and the tween holding their debuff.
  - Targets of debuffs should be able to cleanse, and this key should be helpful in organizing those.
