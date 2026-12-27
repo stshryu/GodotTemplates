@@ -1,6 +1,7 @@
 extends Node2D
 
 @onready var global_debuff_container: Node2D = %GlobalDebuffTweenContainer
+var master_debuff_key: Dictionary = {}
 
 # Called when the node enters the scene tree for the first time.
 func _ready() -> void:
